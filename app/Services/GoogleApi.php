@@ -54,7 +54,7 @@ class GoogleApi
 
             $ch = curl_init();
 
-            curl_setopt($ch, CURLOPT_URL, "https://maps.googleapis.com/maps/api/distancematrix/json?origins=".$origem."&destinations=".$destino."&key=AIzaSyBeqkrAvRUWNwYv5u5f46qkYZPAnl5Ml-s&units=metric&mode=driving");
+            curl_setopt($ch, CURLOPT_URL, "https://maps.googleapis.com/maps/api/distancematrix/json?origins=".$origem."&destinations=".$destino."&key=&units=metric&mode=driving");
             curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
             curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'GET');
 
