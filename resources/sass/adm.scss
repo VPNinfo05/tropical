@@ -1,0 +1,136 @@
+
+/* Preflight will be injected here */
+/* @tailwind base;
+
+@tailwind components;
+
+@tailwind utilities; */
+
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+[v-cloak] { display: none; }
+
+*{
+    outline: none;
+    font-family: 'Roboto', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    font-smooth: always;
+}
+
+a {
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus {outline:0;}
+
+.top-bar-shadow{
+    box-shadow: 0px 4px 5px rgba(0, 0, 0, 0.14),
+                0px 1px 10px rgba(0, 0, 0, 0.12),
+                0px 2px 4px rgba(0, 0, 0, 0.2) !important;
+}
+
+.bottom-bar {
+    height: 64px;
+}
+
+@media (max-width: 599px){
+  .bottom-bar {
+    height: 56px;
+  }
+}
+
+
+
+.fade-enter-active, .fade-leave-active {
+  transition: opacity .5s;
+}
+.fade-enter, .fade-leave-to /* .fade-leave-active below version 2.1.8 */ {
+  opacity: 0;
+}
+
+/* Enter and leave animations can use different */
+/* durations and timing functions.              */
+.slide-fade-enter-active {
+  transition: all .3s ease;
+}
+.slide-fade-leave-active {
+  transition: all .8s cubic-bezier(1.0, 0.5, 0.8, 1.0);
+}
+.slide-fade-enter, .slide-fade-leave-to
+/* .slide-fade-leave-active below version 2.1.8 */ {
+  transform: translateX(10px);
+  opacity: 0;
+}
+
+.adm-bg-gray {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.adm-nav-link {
+
+  padding: 0.75rem;
+  display: flex;
+  color: rgb(255 255 255 / 80%);
+  font-weight: bold;
+  border-top-left-radius: 1.5rem;
+  border-bottom-left-radius: 1.5rem;
+  border-right: 0px;
+
+  &:hover{
+    background-color: rgb(255 255 255 / 10%);
+  }
+
+  &.active {
+    background-color: rgb(255 255 255 / 20%);
+    color: white;
+  }
+}
+
+.adm-bg-gradient-logo {
+  background: linear-gradient(90deg, #D6DB1B 0%, #178947 100%);
+}
+
+.adm-ellipse-home {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: 1007px;
+  top: 509.54px;
+  background: linear-gradient(90deg, #D6DB1B 0%, #178947 100%);
+  transform: rotate(-13.21deg);
+}
+
+.adm-picole-img-home {
+  position: absolute;
+  width: 250px;
+  height: 323.1px;
+  left: 1039px;
+  top: 536.22px;
+  background: url(image.png);
+  transform: rotate(-15.12deg);
+}
+
+.adm-sidebar-logo{
+  -webkit-filter: drop-shadow(3px 3px 0 white)
+                  drop-shadow(-3px -3px 0 white);
+  filter: drop-shadow(3px 3px 0 white)
+          drop-shadow(-3px -3px 0 white);
+}
+
+thead{
+  text-shadow: 3px 3px 3px rgb(0 0 0 / 30%);
+}
+
+.config-card {
+  transition: all 0.5s;
+}
+.config-card:hover{
+  transform: scale(0.95);
+}

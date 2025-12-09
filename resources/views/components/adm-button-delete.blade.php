@@ -1,0 +1,1 @@
+<button class="bg-red-500 text-white rounded p-2 mx-4 w-44" onclick="$(this).attr('disabled', true); if(confirm('Tem certeza que deseja deletar este item?')){ $('#{{$form}}').submit(); }" type="button">Deletar</button>
